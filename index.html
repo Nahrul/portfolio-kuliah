@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio pribadi mahasiswa informatika dengan fokus pada machine learning, data science, web development, UI/UX, dan AI." />
+  <title>Portfolio | Mahasiswa Informatika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-card">
+      <div class="loader-orbit"></div>
+      <p>Memuat portfolio...</p>
+    </div>
+  </div>
+
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a class="brand" href="#home">
+        <span class="brand-mark">N</span>
+        <span class="brand-text">
+          <strong>Portfolio</strong>
+          <small>Nahrul Hayat</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-panel" id="navPanel">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#timeline" class="nav-link">Timeline</a></li>
+          <li><a href="#certificates" class="nav-link">Sertifikat</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark light mode">
+          <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+          <span class="theme-toggle-text">Dark</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Mahasiswa Informatika | Future Software Engineer</p>
+          <h1>Halo, saya <span class="gradient-text">Nahrul Hayat</span>.</h1>
+          <div class="typing-wrap">
+            <span class="typing-label">Saya adalah</span>
+            <span class="typing-text" id="typingText" aria-live="polite"></span>
+          </div>
+          <p class="hero-description">
+            Saya membangun pengalaman digital yang modern, terukur, dan berdampak dengan fokus pada Machine Learning,
+            Data Science, Web Development, UI/UX Design, Quantum Computing, dan Artificial Intelligence.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/cv/cv-saya.pdf" download>
+              Download CV
+            </a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+          <div class="hero-stats">
+            <article class="mini-stat glass-card">
+              <strong>12+</strong>
+              <span>Project Selesai</span>
+            </article>
+            <article class="mini-stat glass-card">
+              <strong>18+</strong>
+              <span>Teknologi Dipelajari</span>
+            </article>
+            <article class="mini-stat glass-card">
+              <strong>3+</strong>
+              <span>Tahun Belajar</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card glass-card">
+            <div class="profile-photo-wrap">
+              <img src="assets/images/profile-avatar.png" alt="Foto profil Nahrul Hayat" class="profile-photo" />
+              <div class="floating-badge badge-top">Open to Internship</div>
+              <div class="floating-badge badge-bottom">UI/UX + ML</div>
+            </div>
+            <div class="profile-meta">
+              <h2>Nahrul Hayat</h2>
+              <h3>NPM: 624C0010</h3>
+              <p>Mahasiswa Informatika yang antusias membangun solusi cerdas dan antarmuka yang manusiawi.</p>
+            </div>
+          </div>
+          <div class="hero-ornament"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>Perjalanan, visi, dan arah karier saya.</h2>
+          <p>Saya seorang mahasiswa informatika yang tertarik menggabungkan logika, desain, dan data untuk membangun produk digital yang kuat.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-card reveal">
+            <h3>Perkenalan Diri</h3>
+            <p>Saya belajar merancang solusi end-to-end mulai dari antarmuka yang intuitif, backend yang stabil, sampai analisis data dan model prediktif.</p>
+          </article>
+          <article class="glass-card about-card reveal">
+            <h3>Riwayat Pendidikan</h3>
+            <p>Menempuh studi Informatika dengan fokus pada pengembangan web, data-driven application, dan eksplorasi artificial intelligence.</p>
+          </article>
+          <article class="glass-card about-card reveal">
+            <h3>Visi Karier</h3>
+            <p>Menjadi software engineer yang adaptif, mampu membangun produk yang modern, scalable, dan relevan untuk kebutuhan industri.</p>
+          </article>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card glass-card reveal">
+            <span class="stat-value" data-count="12">0</span>
+            <span class="stat-label">Project Selesai</span>
+          </article>
+          <article class="stat-card glass-card reveal">
+            <span class="stat-value" data-count="18">0</span>
+            <span class="stat-label">Teknologi Dipelajari</span>
+          </article>
+          <article class="stat-card glass-card reveal">
+            <span class="stat-value" data-count="3">0</span>
+            <span class="stat-label">Tahun Pengalaman Belajar</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Skill stack yang saya pelajari dan terus saya asah.</h2>
+        </div>
+
+        <div class="skills-layout">
+          <article class="glass-card skill-group reveal">
+            <h3>Frontend</h3>
+            <div class="skill-list">
+              <div class="skill-item" data-progress="95">
+                <div class="skill-head"><span class="skill-icon html">H</span><span>HTML</span><strong>95%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="92">
+                <div class="skill-head"><span class="skill-icon css">C</span><span>CSS</span><strong>92%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="90">
+                <div class="skill-head"><span class="skill-icon js">JS</span><span>JavaScript</span><strong>90%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="76">
+                <div class="skill-head"><span class="skill-icon vue">V</span><span>Vue.js</span><strong>76%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-group reveal">
+            <h3>Backend</h3>
+            <div class="skill-list">
+              <div class="skill-item" data-progress="84">
+                <div class="skill-head"><span class="skill-icon gas">G</span><span>Google Apps Script</span><strong>84%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="72">
+                <div class="skill-head"><span class="skill-icon node">N</span><span>Node.js</span><strong>72%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-group reveal">
+            <h3>Database</h3>
+            <div class="skill-list">
+              <div class="skill-item" data-progress="80">
+                <div class="skill-head"><span class="skill-icon db">M</span><span>MySQL</span><strong>80%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="78">
+                <div class="skill-head"><span class="skill-icon firebase">F</span><span>Firebase</span><strong>78%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="88">
+                <div class="skill-head"><span class="skill-icon sheets">S</span><span>Google Spreadsheet Database</span><strong>88%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-group reveal">
+            <h3>Data Science</h3>
+            <div class="skill-list">
+              <div class="skill-item" data-progress="86">
+                <div class="skill-head"><span class="skill-icon py">P</span><span>Python</span><strong>86%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="83">
+                <div class="skill-head"><span class="skill-icon pandas">Pd</span><span>Pandas</span><strong>83%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="81">
+                <div class="skill-head"><span class="skill-icon numpy">Np</span><span>NumPy</span><strong>81%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+              <div class="skill-item" data-progress="75">
+                <div class="skill-head"><span class="skill-icon sklearn">Sk</span><span>Scikit-Learn</span><strong>75%</strong></div>
+                <div class="skill-bar"><span></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-group reveal tools-group">
+            <h3>Tools</h3>
+            <div class="skill-list tools-grid">
+              <div class="tool-chip"><span class="tool-icon">⌘</span>Git</div>
+              <div class="tool-chip"><span class="tool-icon">◎</span>GitHub</div>
+              <div class="tool-chip"><span class="tool-icon">✦</span>Figma</div>
+              <div class="tool-chip"><span class="tool-icon">⟐</span>Linux</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Beberapa karya yang menonjolkan pengembangan produk, data, dan eksperimen desain.</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter project">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="web" type="button">Web App</button>
+          <button class="filter-btn" data-filter="data" type="button">Data & ML</button>
+          <button class="filter-btn" data-filter="design" type="button">Design</button>
+          <button class="filter-btn" data-filter="research" type="button">Research</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card glass-card reveal" data-category="web,featured">
+            <div class="project-thumb thumb-1">
+              <span>Multi User</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Money Manager</h3>
+              <p>Aplikasi keuangan pribadi untuk memantau pemasukan, pengeluaran, dan ringkasan transaksi dalam satu dashboard modern.</p>
+              <div class="project-tags">
+                <span>Vue</span><span>MySQL</span><span>Google Apps Script</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="data,featured">
+            <div class="project-thumb thumb-2">
+              <span>Analytics</span>
+            </div>
+            <div class="project-body">
+              <h3>Dashboard Analytics</h3>
+              <p>Dashboard interaktif untuk memvisualisasikan insight bisnis, KPI, dan performa harian secara ringkas dan informatif.</p>
+              <div class="project-tags">
+                <span>JavaScript</span><span>Charting</span><span>Firebase</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="web,data">
+            <div class="project-thumb thumb-3">
+              <span>Automation</span>
+            </div>
+            <div class="project-body">
+              <h3>Google Apps Script + Spreadsheet</h3>
+              <p>Solusi otomasi workflow sederhana yang menghubungkan spreadsheet dengan logika bisnis ringan dan notifikasi otomatis.</p>
+              <div class="project-tags">
+                <span>Apps Script</span><span>Sheets</span><span>Automation</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="data,ml">
+            <div class="project-thumb thumb-4">
+              <span>Prediction</span>
+            </div>
+            <div class="project-body">
+              <h3>TikTok Viral Prediction</h3>
+              <p>Eksplorasi machine learning untuk memprediksi potensi viral video berdasarkan fitur performa dan pola engagement.</p>
+              <div class="project-tags">
+                <span>Python</span><span>Pandas</span><span>Scikit-Learn</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="ml,data">
+            <div class="project-thumb thumb-5">
+              <span>FYP</span>
+            </div>
+            <div class="project-body">
+              <h3>Prediksi Video FYP</h3>
+              <p>Model prediktif untuk menganalisis peluang konten masuk For You Page dengan pendekatan data science yang praktis.</p>
+              <div class="project-tags">
+                <span>NumPy</span><span>ML Pipeline</span><span>Python</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="web,design">
+            <div class="project-thumb thumb-6">
+              <span>Responsive</span>
+            </div>
+            <div class="project-body">
+              <h3>Wedding Invitation Website</h3>
+              <p>Undangan digital yang elegan, responsif, dan mudah digunakan dengan nuansa premium dan storytelling visual.</p>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>Responsive</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="design,web">
+            <div class="project-thumb thumb-7">
+              <span>Modern UI</span>
+            </div>
+            <div class="project-body">
+              <h3>Modern Design</h3>
+              <p>Eksperimen visual untuk mengeksplorasi layout premium, komposisi ruang, dan komponen UI yang terasa contemporary.</p>
+              <div class="project-tags">
+                <span>Figma</span><span>UI System</span><span>Prototype</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="research,ml">
+            <div class="project-thumb thumb-8">
+              <span>Quantum</span>
+            </div>
+            <div class="project-body">
+              <h3>Quantum Computing Research</h3>
+              <p>Studi dan eksplorasi quantum algorithm untuk memahami potensi komputasi generasi berikutnya dalam riset modern.</p>
+              <div class="project-tags">
+                <span>Research</span><span>Quantum</span><span>AI</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline" id="timeline">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Timeline</p>
+          <h2>Perjalanan belajar dan pengembangan yang membentuk arah saya saat ini.</h2>
+        </div>
+
+        <div class="timeline-list">
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-year">2022</span>
+            <h3>Masuk Informatika</h3>
+            <p>Mulai membangun fondasi dalam pemrograman, logika komputasi, dan proses berpikir sistematis.</p>
+          </article>
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-year">2023</span>
+            <h3>Belajar Web Development</h3>
+            <p>Mempelajari HTML, CSS, JavaScript, dan pola pengembangan antarmuka yang responsif dan mudah dipelihara.</p>
+          </article>
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-year">2024</span>
+            <h3>Mengembangkan Aplikasi Keuangan</h3>
+            <p>Menerapkan pengelolaan data, integrasi spreadsheet, dan workflow pengguna untuk aplikasi produktivitas.</p>
+          </article>
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-year">2025</span>
+            <h3>Belajar Machine Learning dan Data Science</h3>
+            <p>Fokus pada analisis data, feature engineering, dan model prediktif untuk problem nyata berbasis data.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certificates" id="certificates">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Sertifikat & Prestasi</p>
+          <h2>Beberapa pencapaian belajar dan kegiatan yang memperkaya pengalaman saya.</h2>
+        </div>
+
+        <div class="certificate-grid">
+          <button class="certificate-card glass-card reveal" type="button" data-title="Dicoding AWS Cloud" data-type="Certificate" data-image="assets/images/dicoding-aws-cloud.png" data-desc="Sertifikat penyelesaian pembelajaran cloud computing dari Dicoding dengan fokus pada layanan dan praktik dasar AWS.">
+            <img src="assets/images/dicoding-aws-cloud.png" alt="Dicoding AWS Cloud" class="certificate-image" />
+            <div class="certificate-content">
+              <span class="certificate-tag">Cloud</span>
+              <h3>Dicoding AWS Cloud</h3>
+              <p>Cloud fundamentals dan layanan AWS.</p>
+            </div>
+          </button>
+          <button class="certificate-card glass-card reveal" type="button" data-title="Dicoding Machine Learning" data-type="Certificate" data-image="assets/images/dicoding-machine-learning.png" data-desc="Sertifikat pembelajaran machine learning yang mencakup fondasi model, evaluasi, dan alur kerja data science.">
+            <img src="assets/images/dicoding-machine-learning.png" alt="Dicoding Machine Learning" class="certificate-image" />
+            <div class="certificate-content">
+              <span class="certificate-tag">Machine Learning</span>
+              <h3>Dicoding Machine Learning</h3>
+              <p>Dasar model prediktif dan evaluasi.</p>
+            </div>
+          </button>
+          <button class="certificate-card glass-card reveal" type="button" data-title="Dicoding Visualisasi Data" data-type="Certificate" data-image="assets/images/dicoding-visualisasi-data.png" data-desc="Sertifikat visualisasi data untuk merancang insight yang jelas lewat grafik, dashboard, dan penyajian data yang efektif.">
+            <img src="assets/images/dicoding-visualisasi-data.png" alt="Dicoding Visualisasi Data" class="certificate-image" />
+            <div class="certificate-content">
+              <span class="certificate-tag">Data Visualization</span>
+              <h3>Dicoding Visualisasi Data</h3>
+              <p>Visualisasi insight dan dashboard data.</p>
+            </div>
+          </button>
+          <button class="certificate-card glass-card reveal" type="button" data-title="Dicoding Web" data-type="Certificate" data-image="assets/images/dicoding-web.png" data-desc="Sertifikat pengembangan web dari Dicoding yang mencakup HTML, CSS, JavaScript, dan praktik front-end modern.">
+            <img src="assets/images/dicoding-web.png" alt="Dicoding Web" class="certificate-image" />
+            <div class="certificate-content">
+              <span class="certificate-tag">Web</span>
+              <h3>Dicoding Web</h3>
+              <p>Frontend development dan web modern.</p>
+            </div>
+          </button>
+          <button class="certificate-card glass-card reveal" type="button" data-title="DQLab Data Science" data-type="Certificate" data-image="assets/images/dqlab-data-science.png" data-desc="Sertifikat data science dari DQLab yang berfokus pada analisis data, pemodelan, dan interpretasi hasil.">
+            <img src="assets/images/dqlab-data-science.png" alt="DQLab Data Science" class="certificate-image" />
+            <div class="certificate-content">
+              <span class="certificate-tag">Data Science</span>
+              <h3>DQLab Data Science</h3>
+              <p>Analisis data dan pemodelan dasar.</p>
+            </div>
+          </button>
+          <button class="certificate-card glass-card reveal" type="button" data-title="Alibaba Cloud Computing" data-type="Certificate" data-image="assets/images/sertifikat-alibaba-cloud-computing.jpg" data-desc="Sertifikat cloud computing dari Alibaba Cloud untuk memperkuat pemahaman layanan komputasi awan dan infrastruktur modern.">
+            <img src="assets/images/sertifikat-alibaba-cloud-computing.jpg" alt="Sertifikat Alibaba Cloud Computing" class="certificate-image" />
+            <div class="certificate-content">
+              <span class="certificate-tag">Cloud</span>
+              <h3>Alibaba Cloud Computing</h3>
+              <p>Infrastruktur cloud dan layanan komputasi.</p>
+            </div>
+          </button>
+          <button class="certificate-card glass-card reveal" type="button" data-title="FreeCodeCamp Responsive Web Design" data-type="Certificate" data-image="assets/images/sertifikat-freecodecamp-responsive-web.png" data-desc="Sertifikat responsive web design dari FreeCodeCamp untuk praktik layout adaptif, semantic HTML, dan styling responsif.">
+            <img src="assets/images/sertifikat-freecodecamp-responsive-web.png" alt="FreeCodeCamp Responsive Web Design" class="certificate-image" />
+            <div class="certificate-content">
+              <span class="certificate-tag">Responsive Web</span>
+              <h3>FreeCodeCamp Responsive Web Design</h3>
+              <p>Layout adaptif dan semantic HTML.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tech-stack" id="tech-stack">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Tech Stack</p>
+          <h2>Teknologi yang saya gunakan bergerak dalam carousel otomatis.</h2>
+        </div>
+
+        <div class="tech-carousel reveal" aria-label="Tech stack carousel">
+          <div class="tech-track" id="techTrack">
+            <div class="tech-item"><span>HTML</span></div>
+            <div class="tech-item"><span>CSS</span></div>
+            <div class="tech-item"><span>JavaScript</span></div>
+            <div class="tech-item"><span>Python</span></div>
+            <div class="tech-item"><span>Vue</span></div>
+            <div class="tech-item"><span>Firebase</span></div>
+            <div class="tech-item"><span>MySQL</span></div>
+            <div class="tech-item"><span>Git</span></div>
+            <div class="tech-item"><span>Figma</span></div>
+            <div class="tech-item"><span>Linux</span></div>
+            <div class="tech-item"><span>HTML</span></div>
+            <div class="tech-item"><span>CSS</span></div>
+            <div class="tech-item"><span>JavaScript</span></div>
+            <div class="tech-item"><span>Python</span></div>
+            <div class="tech-item"><span>Vue</span></div>
+            <div class="tech-item"><span>Firebase</span></div>
+            <div class="tech-item"><span>MySQL</span></div>
+            <div class="tech-item"><span>Git</span></div>
+            <div class="tech-item"><span>Figma</span></div>
+            <div class="tech-item"><span>Linux</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <div class="section-heading align-left">
+            <p class="eyebrow">Contact</p>
+            <h2>Hubungi saya untuk magang, freelance, atau kolaborasi proyek.</h2>
+            <p>Saya terbuka untuk diskusi produk, pengembangan web, analisis data, dan eksplorasi AI yang relevan dengan kebutuhan tim.</p>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:624c0010@student.mahardika.ac.id" class="contact-link glass-card">
+              <span class="contact-icon">@</span>
+              <div><strong>Email</strong><p>624c0010@student.mahardika.ac.id</p></div>
+            </a>
+            <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="contact-link glass-card">
+              <span class="contact-icon">G</span>
+              <div><strong>GitHub</strong><p>github.com/Nahrul</p></div>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="contact-link glass-card">
+              <span class="contact-icon">in</span>
+              <div><strong>LinkedIn</strong><p>linkedin.com/in/nahrul-hayat</p></div>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noreferrer" class="contact-link glass-card">
+              <span class="contact-icon">IG</span>
+              <div><strong>Instagram</strong><p>@nahdevl.io</p></div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="name">Nama</label>
+            <input id="name" name="name" type="text" placeholder="Nama lengkap" />
+            <small class="form-error" data-error-for="name"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="nama@email.com" />
+            <small class="form-error" data-error-for="email"></small>
+          </div>
+          <div class="form-row">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tulis pesan Anda..."></textarea>
+            <small class="form-error" data-error-for="message"></small>
+          </div>
+          <button class="btn btn-primary btn-submit" type="submit">Kirim Pesan</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Nahrul Hayat. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/Nahrul" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/nahrul-hayat" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://instagram.com/nahdevl.io" target="_blank" rel="noreferrer">Instagram</a>
+      </div>
+      <a class="back-top" id="backToTop" href="#home" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="certificateModal" aria-hidden="true">
+    <div class="modal-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Tutup modal">×</button>
+      <p class="certificate-tag" id="modalType">Certificate</p>
+      <img id="modalImage" class="modal-image" alt="Preview sertifikat" />
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
